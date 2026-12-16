@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulir Service Motor</title>
+</head>
+<body>
+    <h2>FORMULIR SERVICE MOTOR</h2>
+    <form method="post" action="simpan_service.php">
+        <table>
+            <tr>
+                <td>Nama Pemilik</td><td>:</td>
+                <td><input type="text" name="nama_pemilik" required/></td>
+            </tr>
+            <tr>
+                <td>No. HP</td><td>:</td>
+                <td><input type="text" name="no_hp" required/></td>
+            </tr>
+            <tr>
+                <td>Plat Nomor</td><td>:</td>
+                <td><input type="text" name="plat_nomor" required/></td>
+            </tr>
+            <tr>
+                <td>Jenis Motor</td><td>:</td>
+                <td><input type="text" name="jenis_motor" required/></td>
+            </tr>
+            <tr>
+                <td>Jenis Service</td><td>:</td>
+                <td>
+                    <select name="jenis_service" required>
+                        <option value="">---- Pilih Jenis Service ----</option>
+                        <option value="Service Rutin">Service Rutin</option>
+                        <option value="Ganti Oli">Ganti Oli</option>
+                        <option value="Ganti Ban">Ganti Ban</option>
+                        <option value="Service Berat">Service Berat</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Keluhan</td><td>:</td>
+                <td><textarea name="keluhan" rows="3" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td>Tanggal Service</td><td>:</td>
+                <td><input type="date" name="tgl_service" required/></td>
+            </tr>
+            <tr align="center">
+                <td colspan="3">
+                    <input type="submit" name="submit" value="Simpan"/>&nbsp;
+                    <input type="reset" value="Reset"/>
+                </td>
+            </tr>
+        </table>
+    </form>
+    <br/>
+    <a href="tampil_service.php">Lihat Data Service</a>
+</body>
+</html>
