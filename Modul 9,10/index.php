@@ -37,7 +37,7 @@
             <td><?php echo $data['Kelas']; ?></td>
             <td>
                 <a href="edit_Modul10.php?Npm=<?php echo $data['Npm']; ?>">Edit</a> |
-                <a href="hapus_Modul10.php?Npm=<?php echo $data['Npm']; ?>" onclick="return confirm('Yakin hapus data ini?')">Hapus</a>
+                <a href="hapus_Modul10.php?Npm=<?php echo $data['Npm']; ?>">Hapus</a>
             </td>
         </tr>
         <?php } ?>
