@@ -21,19 +21,19 @@
     <table>
         <tr>
             <td>NPM</td>
-            <td><input type="text" name="npm"></td>
+            <td><input type="text" name="Npm"></td>
         </tr>
         <tr>
             <td>Nama</td>
-            <td><input type="text" name="nama"></td>
+            <td><input type="text" name="Nama"></td>
         </tr>
         <tr>
             <td>Alamat</td>
-            <td><input type="text" name="alamat"></td>
+            <td><input type="text" name="Alamat"></td>
         </tr>
         <tr>
             <td>Kelas</td>
-            <td><input type="text" name="kelas"></td>
+            <td><input type="text" name="Kelas"></td>
         </tr>
         <tr>
             <td></td>

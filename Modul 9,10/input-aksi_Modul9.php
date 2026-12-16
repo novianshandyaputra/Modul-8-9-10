@@ -1,9 +1,9 @@
 <?php
 include 'koneksi.php';
-$npm = $_POST['npm'];
-$nama = $_POST['nama'];
-$alamat = $_POST['alamat'];
-$kelas = $_POST['kelas'];
+$npm = $_POST['Npm'];
+$nama = $_POST['Nama'];
+$alamat = $_POST['Alamat'];
+$kelas = $_POST['Kelas'];
 
 mysqli_query($koneksi, "INSERT INTO mahasis VALUES('$npm','$nama','$alamat','$kelas')");
 

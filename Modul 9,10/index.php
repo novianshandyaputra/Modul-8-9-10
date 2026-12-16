@@ -1,7 +1,8 @@
+<?php include "koneksi.php"; ?>
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Membuat Database dan Menampilkan data dari database dengan PHP</title>
+    <title>Menampilkan Data dari Database</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
@@ -12,27 +13,32 @@
     </div>
     <br/>
 
-    <br/>
+    <!-- Link Tambah Data -->
+    <a href="input_Modul9.php">+ Tambah Data</a>
+    <br/><br/>
 
     <h3>Data Mahasiswa</h3>
-    <table border="1" class="table">
+    <table border="1">
         <tr>
             <th>NPM</th>
             <th>Nama</th>
             <th>Alamat</th>
             <th>Kelas</th>
+            <th>Aksi</th>   <!-- kolom baru -->
         </tr>
         <?php
-        include "koneksi.php";
         $query_mysql = mysqli_query($koneksi, "SELECT * FROM mahasis") or die(mysqli_error($koneksi));
-        $nomor = 1;
-        while($data = mysqli_fetch_array($query_mysql)){
+        while ($data = mysqli_fetch_array($query_mysql)) {
         ?>
         <tr>
-            <td><?php echo $data['npm']; ?></td>
-            <td><?php echo $data['nama']; ?></td>
-            <td><?php echo $data['alamat']; ?></td>
-            <td><?php echo $data['kelas']; ?></td>
+            <td><?php echo $data['Npm']; ?></td>
+            <td><?php echo $data['Nama']; ?></td>
+            <td><?php echo $data['Alamat']; ?></td>
+            <td><?php echo $data['Kelas']; ?></td>
+            <td>
+                <a href="edit_Modul10.php?Npm=<?php echo $data['Npm']; ?>">Edit</a> |
+                <a href="hapus_Modul10.php?Npm=<?php echo $data['Npm']; ?>" onclick="return confirm('Yakin hapus data ini?')">Hapus</a>
+            </td>
         </tr>
         <?php } ?>
     </table>

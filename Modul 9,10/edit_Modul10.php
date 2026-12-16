@@ -17,27 +17,27 @@
 
 <?php
 include "koneksi.php";
-$npm = $_GET['npm'];
-$query_mysql = mysqli_query($koneksi, "SELECT * FROM mahasis WHERE npm='$npm'") or die(mysqli_error($koneksi));
+$npm = $_GET['Npm'];
+$query_mysql = mysqli_query($koneksi, "SELECT * FROM mahasis WHERE Npm='$npm'") or die(mysqli_error($koneksi));
 while($data = mysqli_fetch_array($query_mysql)){
 ?>
 <form action="update.php" method="post">
     <table>
         <tr>
             <td>NPM</td>
-            <td><input type="text" name="npm" value="<?php echo $data['Npm']; ?>"></td>
+            <td><input type="text" name="Npm" value="<?php echo $data['Npm']; ?>"></td>
         </tr>
         <tr>
             <td>Nama</td>
-            <td><input type="text" name="nama" value="<?php echo $data['Nama']; ?>"></td>
+            <td><input type="text" name="Nama" value="<?php echo $data['Nama']; ?>"></td>
         </tr>
         <tr>
             <td>Alamat</td>
-            <td><input type="text" name="alamat" value="<?php echo $data['Alamat']; ?>"></td>
+            <td><input type="text" name="Alamat" value="<?php echo $data['Alamat']; ?>"></td>
         </tr>
         <tr>
             <td>Kelas</td>
-            <td><input type="text" name="kelas" value="<?php echo $data['Kelas']; ?>"></td>
+            <td><input type="text" name="Kelas" value="<?php echo $data['Kelas']; ?>"></td>
         </tr>
         <tr>
             <td></td>
