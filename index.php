@@ -29,10 +29,10 @@
         while($data = mysqli_fetch_array($query_mysql)){
         ?>
         <tr>
-            <td><?php echo $data['npm']; ?></td>
-            <td><?php echo $data['nama']; ?></td>
-            <td><?php echo $data['alamat']; ?></td>
-            <td><?php echo $data['kelas']; ?></td>
+            <td><?php echo $data['Npm']; ?></td>
+            <td><?php echo $data['Nama']; ?></td>
+            <td><?php echo $data['Alamat']; ?></td>
+            <td><?php echo $data['Kelas']; ?></td>
         </tr>
         <?php } ?>
     </table>

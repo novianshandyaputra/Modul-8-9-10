@@ -21,7 +21,7 @@ $npm = $_GET['Npm'];
 $query_mysql = mysqli_query($koneksi, "SELECT * FROM mahasis WHERE Npm='$npm'") or die(mysqli_error($koneksi));
 while($data = mysqli_fetch_array($query_mysql)){
 ?>
-<form action="update.php" method="post">
+<form action="update_Modul10.php" method="post">
     <table>
         <tr>
             <td>NPM</td>
